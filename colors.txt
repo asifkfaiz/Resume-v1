@@ -1,0 +1,4 @@
+
+accent-color: #e75b47;    
+dark-color: #32231a;       
+light-bg-color: #f0f5f2;   
